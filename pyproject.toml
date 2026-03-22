@@ -7,3 +7,6 @@ dependencies = [
     "requests",
 ]
 requires-python=">= 3.8"
+
+[tool.setuptools]
+py-modules = ["comparison_source", "comparison_bigquery", "comparison_trigger"]
