@@ -2,7 +2,7 @@ import json
 from google.cloud import secretmanager
 from google.cloud import bigquery
 import requests
-class Comparison:
+class Comparison_source:
     def __init__(self,comparison_name:str,dimension_filter:str,comparison_start_date:str,comparison_end_date:str,
                  secret_name:str,project_id:str):
         self.comparison_name = comparison_name
