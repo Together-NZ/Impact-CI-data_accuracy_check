@@ -64,7 +64,6 @@ class Comparison_source:
         click = response.json()["data"][0]["clicks"]
         return media_cost,impression,click
     
-    
 
     
     #projects/739679429225/secrets/airflow-variables-meltano_amp_main
